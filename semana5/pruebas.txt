@@ -1,0 +1,5 @@
+Ruta /: devuelve el mensaje "Servidor activo" para confirmar que el servidor está funcionando.
+
+Ruta /saludo: responde con "Hola comunidad" para mostrar un mensaje general del servicio.
+
+Ruta /mensaje/juan: muestra "Hola juan" al usar un parámetro de ruta llamado nombre.
